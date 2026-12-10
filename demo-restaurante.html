@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DEMO — Casa Pimentón, restaurante en Murcia (ejemplo de Iván Web Studio)</title>
+<meta name="description" content="DEMO / EJEMPLO: web de muestra para un restaurante ficticio en Murcia, Casa Pimentón. Carta digital, menú del día y reservas por WhatsApp. Ejemplo creado por Iván Web Studio.">
+<meta name="robots" content="noindex, nofollow">
+<style>
+:root{--bg:#f4f6f0;--ink:#0b1a12;--g:#1f6b3a;--lim:#c9f23d;--mist:#e7eddf;--mut:#4a5c50;--card:#fff;--line:#d5dfd0;--hero:#0b1f14;--hi:#f4f6f0;--f:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+@media (prefers-color-scheme:dark){:root{--bg:#08110b;--ink:#e8efe5;--g:#8be0a4;--mist:#101c14;--mut:#a9b9ad;--card:#101c14;--line:#233428;--hero:#0a1a10}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.0625rem/1.65 var(--f)}
+h1,h2,h3{margin:0 0 .5em;line-height:1.05;letter-spacing:-.035em;font-weight:800}
+h2{font-size:clamp(1.8rem,4.6vw,2.6rem)}h3{font-size:1.2rem}
+p{margin:0 0 1em;max-width:60ch}a{color:var(--g)}
+:focus-visible{outline:3px solid var(--lim);outline-offset:3px}
+.wrap{max-width:70rem;margin:0 auto;padding:0 1.25rem}
+.demo-banner{background:#c9f23d;color:#0b1a12;text-align:center;font-weight:800;padding:.7rem 1rem;font-size:1rem}
+.sec{padding:4rem 0}.alt{background:var(--mist)}
+.lead{color:var(--mut);font-size:1.18rem}
+header{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-block:.65rem;flex-wrap:wrap}
+.brand{font-weight:800;font-size:1.2rem;color:var(--ink);text-decoration:none}
+nav{display:flex;gap:1.1rem;flex-wrap:wrap;font-size:.95rem}nav a{color:var(--ink);text-decoration:none}nav a:hover{text-decoration:underline}
+.btn{display:inline-block;background:var(--lim);color:#0b1a12;font:700 1rem var(--f);text-decoration:none;padding:.95rem 1.6rem;border-radius:.7rem;border:2px solid var(--lim)}
+.btn.gh{background:transparent;color:inherit;border-color:currentColor}
+.hero{background:radial-gradient(circle at 85% 12%,rgba(201,242,61,.22),transparent 45%),var(--hero);color:var(--hi);padding:4rem 0}
+.hero h1{font-size:clamp(2.4rem,6vw,4rem)}.hero .lead{color:#cbdacb}
+.act{display:flex;gap:.8rem;flex-wrap:wrap;margin:1.8rem 0}
+.g3{display:grid;gap:1.4rem;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr))}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:1.1rem;padding:1.5rem}
+.menu{list-style:none;margin:0;padding:0}
+.menu li{display:flex;justify-content:space-between;gap:1rem;padding:.7rem 0;border-bottom:1px solid var(--line)}
+.menu li span:last-child{font-weight:700;white-space:nowrap}
+table{border-collapse:collapse;width:100%;max-width:32rem}
+td,th{padding:.5rem 0;border-bottom:1px solid var(--line);text-align:left}
+td:last-child{text-align:right}
+.contact{background:var(--hero);color:var(--hi)}.contact a:not(.btn){color:var(--lim)}
+footer{padding:2rem 0;font-size:.95rem;color:var(--mut)}
+.note{background:var(--mist);border:1px solid var(--line);border-radius:.8rem;padding:1rem 1.2rem;max-width:60ch}
+</style>
+</head>
+<body>
+<div class="demo-banner" role="note">⚠ DEMO / EJEMPLO — «Casa Pimentón» es un restaurante ficticio. Esta es una web de muestra creada por Iván Web Studio, no es un negocio real.</div>
+<header><div class="wrap"><a class="brand" href="#inicio">Casa Pimentón — DEMO</a>
+<nav aria-label="Principal"><a href="#inicio">Inicio</a><a href="#carta">Carta</a><a href="#menu-dia">Menú del día</a><a href="#horario">Horario</a><a href="#contacto">Contacto</a></nav></div></header>
+
+<main id="inicio">
+<section class="hero"><div class="wrap">
+  <p style="font-weight:800;color:var(--lim);margin-bottom:.5rem">DEMO / EJEMPLO — Restaurante ficticio</p>
+  <h1>Casa Pimentón</h1>
+  <p class="lead">Cocina murciana de la huerta, en Murcia. Carta, menú del día y reservas por WhatsApp, todo claro en el móvil.</p>
+  <p style="color:#cbdacb">Abierto hoy hasta las 23:30 · Cocina murciana · Murcia</p>
+  <div class="act"><a class="btn" href="https://wa.me/34622185319?text=Hola%2C%20quiero%20reservar%20una%20mesa%20en%20Casa%20Piment%C3%B3n%20(DEMO).%20%C2%BFMe%20confirm%C3%A1is%20mesa%20para%20hoy%3F">Reservar por WhatsApp</a><a class="btn gh" href="#carta">Ver la carta</a></div>
+  <p style="color:#cbdacb;font-size:.95rem">El botón de WhatsApp de esta demo escribe a Iván Web Studio con un mensaje de ejemplo, para que veas cómo funcionaría la reserva. «Casa Pimentón» no existe: es un ejemplo.</p>
+</div></section>
+
+<section class="sec" id="carta"><div class="wrap">
+  <h2>La carta</h2>
+  <p class="lead">Precios y platos de ejemplo, para mostrar cómo se vería la carta digital de tu restaurante.</p>
+  <div class="g3">
+    <div class="tile"><h3>Para picar</h3>
+      <ul class="menu"><li><span>Ensalada murciana (ejemplo)</span><span>9 €</span></li><li><span>Zarangollo (ejemplo)</span><span>8 €</span></li><li><span>Marinera murciana (ejemplo)</span><span>3 €</span></li></ul></div>
+    <div class="tile"><h3>Platos principales</h3>
+      <ul class="menu"><li><span>Arroz y verduras de la huerta (ejemplo)</span><span>14 €</span></li><li><span>Caldero (ejemplo)</span><span>18 €</span></li><li><span>Michirones (ejemplo)</span><span>12 €</span></li></ul></div>
+    <div class="tile"><h3>Postres</h3>
+      <ul class="menu"><li><span>Paparajotes (ejemplo)</span><span>5 €</span></li><li><span>Arroz con leche (ejemplo)</span><span>5 €</span></li><li><span>Fruta de temporada (ejemplo)</span><span>4 €</span></li></ul></div>
+  </div>
+  <p style="margin-top:1.5rem">¿Alergias o intolerancias? En la web real, cada plato llevaría sus alérgenos y se podría preguntar por WhatsApp antes de reservar.</p>
+</div></section>
+
+<section class="sec alt" id="menu-dia"><div class="wrap">
+  <h2>Menú del día</h2>
+  <p class="lead">De lunes a viernes, al mediodía. Ejemplo de cómo se publicaría el menú, fácil de cambiar cada semana.</p>
+  <div class="tile" style="max-width:34rem">
+    <h3>Menú del día — ejemplo</h3>
+    <p><strong>Primero (a elegir):</strong> ensalada murciana o zarangollo.<br><strong>Segundo (a elegir):</strong> arroz y verduras o michirones.<br><strong>Postre:</strong> paparajotes o fruta de temporada.<br><strong>Incluye:</strong> pan y bebida.</p>
+    <p style="font-size:1.6rem;font-weight:800;margin:0">14 € <small style="font-size:1rem;font-weight:400">(precio de ejemplo)</small></p>
+  </div>
+</div></section>
+
+<section class="sec" id="horario"><div class="wrap">
+  <h2>Horario y precios</h2>
+  <table>
+    <tr><th>Día</th><th>Horario (ejemplo)</th></tr>
+    <tr><td>Lunes a viernes</td><td>13:00 – 16:00 y 20:00 – 23:30</td></tr>
+    <tr><td>Sábado</td><td>13:00 – 16:30 y 20:00 – 23:30</td></tr>
+    <tr><td>Domingo</td><td>13:00 – 16:00</td></tr>
+  </table>
+  <p style="margin-top:1.5rem">Precio medio por persona: unos 20 € (ejemplo). Menú del día: 14 € (ejemplo). Carta: platos entre 3 € y 18 € (ejemplo).</p>
+  <h3>Ubicación (ejemplo)</h3>
+  <p>Calle de Ejemplo 12, 30001 Murcia — <strong>dirección ficticia, solo para mostrar cómo se vería la ubicación</strong>. En la web real iría la dirección verdadera del restaurante, con mapa y cómo llegar.</p>
+</div></section>
+
+<section class="sec alt"><div class="wrap">
+  <h2>¿Te gusta cómo quedaría la web de tu restaurante?</h2>
+  <p>Esta demo la hizo Iván Web Studio para mostrar el formato: carta digital, menú del día, horario y reservas por WhatsApp. Tu web se haría con tus platos, tus precios, tus fotos y tus horarios reales.</p>
+  <p><a class="btn" href="restaurantes.html">Ver el servicio para restaurantes</a></p>
+</div></section>
+
+<section class="sec contact" id="contacto"><div class="wrap">
+  <h2>Contacto — demo</h2>
+  <p class="lead" style="color:#cbdacb">En esta demo, el botón de WhatsApp escribe a Iván Web Studio con un mensaje de ejemplo. «Casa Pimentón» no tiene teléfono ni correo propios: es ficticio.</p>
+  <div class="act"><a class="btn" href="https://wa.me/34622185319?text=Hola%20Iv%C3%A1n%2C%20he%20visto%20la%20demo%20de%20Casa%20Piment%C3%B3n%20y%20quiero%20una%20web%20as%C3%AD%20para%20mi%20restaurante%20en%20Murcia.">Escribir por WhatsApp (demo)</a><a class="btn gh" href="mailto:contacto.ivanwebstudio@gmail.com?subject=Demo%20Casa%20Piment%C3%B3n%20%E2%80%94%20quiero%20una%20web%20para%20mi%20restaurante">Enviar un email a Iván Web Studio</a></div>
+  <p>Iván Web Studio — WhatsApp: <a href="https://wa.me/34622185319">+34 622 18 53 19</a> · Teléfono: <a href="tel:+34622185319">+34 622 18 53 19</a> · Email: <a href="mailto:contacto.ivanwebstudio@gmail.com">contacto.ivanwebstudio@gmail.com</a></p>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <p><strong>DEMO / EJEMPLO — «Casa Pimentón» es un restaurante ficticio.</strong> Web de muestra creada por Iván Web Studio para enseñar cómo quedaría la web de un restaurante en Murcia. No es un negocio real, no tiene reseñas ni valoraciones, y la dirección, los horarios y los precios son ejemplos.</p>
+  <p>© 2026 Iván Web Studio — Demo creada por Iván Web Studio. <a href="restaurantes.html">Servicio para restaurantes</a> · <a href="../index.html">Página principal de Iván Web Studio</a></p>
+</div></footer>
+</body>
+</html>
